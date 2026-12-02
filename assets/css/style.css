@@ -2382,22 +2382,22 @@ rose {
 
 .about-text,
 .research-text {
-  font-size: calc(var(--fs-6) + 2px);
+  font-size: calc(var(--fs-6) + 1px);
 }
 
 .research-title {
-  font-size: 1.05rem;
+  font-size: 1rem;
 }
 
 .research,
 .research-authors,
 .research-venue,
 .research-link {
-  font-size: 0.95rem;
+  font-size: 0.9rem;
 }
 
 .tag {
-  font-size: 0.85rem;
+  font-size: 0.8rem;
 }
 
 /* smaller profile photo on phones/tablets so the collapsed card isn't cut off */
