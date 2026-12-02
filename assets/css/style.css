@@ -154,8 +154,8 @@ textarea {
 }
 
 ::selection {
-  background: var(--dusty-rose);
-  color: var(--smoky-black);
+  background: hsla(10, 60%, 65%, 0.25);
+  color: inherit;
 }
 
 :focus {
@@ -2365,4 +2365,46 @@ rose {
   /* your olive color */
   font-weight: bold;
   /* keeps the <b> style */
+}
+/*-----------------------------------*\
+  #SINGLE PAGE LAYOUT
+\*-----------------------------------*/
+
+.page-section {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--jet);
+}
+
+/*-----------------------------------*\
+  #LARGER TEXT
+\*-----------------------------------*/
+
+.about-text,
+.research-text {
+  font-size: calc(var(--fs-6) + 2px);
+}
+
+.research-title {
+  font-size: 1.05rem;
+}
+
+.research,
+.research-authors,
+.research-venue,
+.research-link {
+  font-size: 0.95rem;
+}
+
+.tag {
+  font-size: 0.85rem;
+}
+
+/* smaller profile photo on phones/tablets so the collapsed card isn't cut off */
+@media (max-width: 1249px) {
+  .profile-box {
+    width: 80px;
+    height: 80px;
+    flex-shrink: 0;
+  }
 }

@@ -48,9 +48,6 @@
         <div class="info-content">
           <h1 class="name" title="Xiaoying Yang">Xiaoying Yang</h1>
 
-          <p class="title">
-            HCI Researcher
-          </p>
         </div>
 
         <button class="info_more-btn" data-sidebar-btn>
@@ -82,12 +79,6 @@
 
 
           <li class="contact-item">
-            <a href="https://x.com/xiaoyingucla" class="contact-link" title="Twitter">
-              <img src="./assets/images/logo-twitter.svg" alt="Twitter" class="icon-img">
-            </a>
-          </li>
-
-          <li class="contact-item">
             <a href="https://www.linkedin.com/in/xyyang09/" class="contact-link" title="Linkedin">
               <img src="./assets/images/logo-linkedin.svg" alt="Linkedin" class="icon-img">
             </a>
@@ -109,34 +100,15 @@
 
     <div class="main-content">
 
-      <!--
-        - #NAVBAR
-      -->
-
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link active" data-nav-link data-target="about">About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link data-target="research">Research</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link data-target="life">Life</button>
-          </li>
-        </ul>
-
-      </nav>
 
       <!--
         - #ABOUT
       -->
 
-      <article class="about  active" data-page="about">
+      <article class="about active" data-page="about">
+
+        <!-- INTRO -->
+        <section id="intro">
 
         <header>
           <h2 class="h2 article-title">About me</h2>
@@ -144,149 +116,27 @@
 
         <section class="about-text">
 
-
           <p>
-
-            <b class="text-bold">&#9733; I am currently looking for academic and industry positions.</b>
-
-            Feel free to <a href="mailto:xiaoyingy@ucla.edu" class="text-link">reach out</a> if you are interested in
-            chatting or collaborating. I am always open to new ideas and opportunities.
-
+            I received my Ph.D. in Electrical and Computer Engineering from
+            <a href="https://www.ucla.edu/" class="text-link">UCLA</a>, advised by
+            <a href="https://yangzhang.dev/" class="text-link">Professor Yang Zhang</a> in the
+            <a href="https://hilab.dev/" class="text-link">HiLab</a>. My dissertation was at the intersection of
+            human-computer interaction, embedded systems -- enabling ubiquitous sensing, communication and actuation
+            on everyday objects. My work has been published in ACM CHI, UIST, and IMWUT.
           </p>
 
-
-          <p>
-
-            I am a PhD candidate at the <a href="https://hilab.dev/" class="text-link">Human-Centered Computing &
-              Intelligent Sensing Lab (HiLab)</a>,
-            <a href="https://www.ee.ucla.edu/" class="text-link">Electrical and Computer Engineering (ECE)</a>,
-            <a href="https://www.ucla.edu/" class="text-link">University of California, Los Angeles (UCLA)</a>,
-            advised by <a href="https://yangzhang.dev/" class="text-link">Professor Yang Zhang</a>. My research is
-            motivated by the vision of ubiquitous computing, where technology will be seamlessly blending into everyday
-            interactions. My background lies in Human-Computer Interaction (HCI), and my dissertation
-            focuses on how the energy and information flow during physical human-object interactions can be utilized to
-            enhance the context-awareness, connectivity and ubiquity of embedded computing systems.
-            I take a system-level research approach, designing both hardware, sensing signals and algorithms, to create
-            solutions that make physical systems low-cost, energy-efficient, intelligent, and easy to use.
-
-          </p>
-
-          <figure style="text-align: center; margin: 2rem 0;"></figure>
-          <img src="./assets/images/research.png" alt="Research illustration"
-            style="display: block; margin: 0 auto; width: 80%; border-radius: 6px; box-shadow: 0 2px 12px rgba(0,0,0,0.08);">
-          <style>
-            /* Reduce contrast for the research figure */
-            .about-text img[alt="Research illustration"] {
-              filter: brightness(0.96) contrast(0.86) saturate(0.98);
-              box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
-            }
-          </style>
-          </figure>
-          <div style="height: 2rem;"></div>
-
-          <p>
-
-            I am a future technology imaginer, passionate about being part of researchers and engineers who are bringing
-            J.A.R.V.I.S. (Just A Rather Very Intelligent System) closer to reality. My PhD training in HCI lets me go
-            beyond daydreaming, turning ideas into tangible, functional prototypes by blending creativity, research, and
-            engineering. My work often integrates computer vision, machine learning, electronics and hardware to deliver
-            innovative solutions. I envision software intelligence and physical devices being developed jointly to truly
-            support everyday tasks and enrich real-life experiences through enjoyable and meaningful interactions.
-
-          </p>
-
-          <header>
-            <h3 class="h3 article-title">Outreach</h3>
-          </header>
-
-
-
-          <section class="about-text">
-            <div style="display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;">
-
-              <figure style="max-width: 400px;">
-                <img src="./assets/images/outreach_3.jpg" alt="Outreach 3"
-                  style="width: 100%; border-radius: 5px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
-                <figcaption style="text-align: center; margin-top: 0.5rem; font-size: 0.9rem; color: #e0e0e0;">
-                  Instructing high school students (LACC) to build prototypes. 2025.
-                </figcaption>
-              </figure>
-
-              <figure style="max-width: 400px;">
-                <img src="./assets/images/outreach_2.jpg" alt="Outreach 2"
-                  style="width: 100%; border-radius: 5px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
-                <figcaption style="text-align: center; margin-top: 0.5rem; font-size: 0.9rem; color: #e0e0e0;">
-                  Presenting research posters at CHI. 2024.
-                </figcaption>
-              </figure>
-
-              <figure style="max-width: 400px;">
-                <img src="./assets/images/outreach_5.jpg" alt="Outreach 5"
-                  style="width: 100%; border-radius: 5px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
-                <figcaption style="text-align: center; margin-top: 0.5rem; font-size: 0.9rem; color: #e0e0e0;">
-                  Presenting Headar demos at UIST. 2023.
-                </figcaption>
-              </figure>
-
-              <figure style="max-width: 400px;">
-                <img src="./assets/images/outreach_4.jpg" alt="Outreach 4"
-                  style="width: 100%; border-radius: 5px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
-                <figcaption style="text-align: center; margin-top: 0.5rem; font-size: 0.9rem; color: #e0e0e0;">
-                  In discussion panels at Ubicomp. 2023.
-                </figcaption>
-              </figure>
-
-              <figure style="max-width: 400px;">
-                <img src="./assets/images/outreach_6.jpg" alt="Outreach 6"
-                  style="width: 100%; border-radius: 5px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
-                <figcaption style="text-align: center; margin-top: 0.5rem; font-size: 0.9rem; color: #e0e0e0;">
-                  At the woman's lunch networking event at UIST. 2023.
-                </figcaption>
-              </figure>
-
-              <figure style="max-width: 400px;">
-                <img src="./assets/images/outreach_1.jpg" alt="Outreach 1"
-                  style="width: 100%; border-radius: 5px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
-                <figcaption style="text-align: center; margin-top: 0.5rem; font-size: 0.9rem; color: #e0e0e0;">
-                  Presenting research demos to undergraduate students at lab tour. 2022.
-                </figcaption>
-              </figure>
-
-
-            </div>
-
-
-          </section>
 
         </section>
 
 
-      </article>
+        </section>
 
-
-      <article class="research" data-page="research">
+        <!-- RESEARCH -->
+        <section class="research page-section" id="research">
 
         <header>
           <h2 class="h2 article-title" style="margin-bottom: 1.0rem;">Research</h2>
         </header>
-
-        <section class="about-intro-text">
-
-          <p>My research has been published in top-tier HCI venues, including:</p>
-
-          <p>ACM Conference on Human Factors in Computing Systems (CHI)</p>
-
-          <p>ACM Symposium on User Interface Software and Technology (UIST)</p>
-
-          <p>ACM Interactive Mobile Wearable and Ubiquitous Technologies (IMWUT)</p>
-
-          <!-- <p id="toggle-all-btn" class="text-bold" style="cursor: pointer;">
-            Click here to expand technical summaries for all research projects
-          </p> -->
-
-        </section>
-
-
 
         <section class="research-list">
 
@@ -321,31 +171,11 @@
                 </a>
 
 
-                <a href="javascript:void(0);" class="research-link expand-btn" onclick="toggleExtraInfo(this)">
-                  <ion-icon name="chevron-down-outline"></ion-icon>
-                  <span class="button-label">Technical Summary</span>
-                </a>
 
 
               </div>
 
 
-              <div class="extra-info">
-                <ul>
-                  <li>- Designed information encoding and decoding schemes for
-                    <b class="highlight-keyword">camera-LED communication</b>
-                  </li>
-                  <li>- Designed and implemented a
-                    <b class="highlight-keyword">real-time</b> image processing pipeline in
-                    <b class="highlight-keyword">C++ (OpenCV)</b>, with
-                    <b class="highlight-keyword">spatiotemporal</b> feature engineering and
-                    <b class="highlight-keyword">graph-based LED tracking</b>
-                  </li>
-                  <li>- Engineered custom
-                    <b class="highlight-keyword">hardware</b> modules across ten AR use cases
-                  </li>
-                </ul>
-              </div>
 
             </div>
 
@@ -385,24 +215,11 @@
                   <ion-icon name="play-circle-outline"></ion-icon> Video
                 </a>
 
-                <a href="javascript:void(0);" class="research-link expand-btn" onclick="toggleExtraInfo(this)">
-                  <ion-icon name="chevron-down-outline"></ion-icon>
-                  <span class="button-label">Technical Summary</span>
-                </a>
 
 
               </div>
 
 
-              <div class="extra-info">
-                <ul>
-                  <li>- Implemented custom analog <b class="highlight-keyword">circuits</b> that convert
-                    harvested energy into haptics
-                  </li>
-                  <li>- Developed and validated four <b class="highlight-keyword">real-world applications</b> across
-                    diverse body activities</li>
-                </ul>
-              </div>
 
             </div>
 
@@ -440,27 +257,11 @@
                   <ion-icon name="play-circle-outline"></ion-icon> Video
                 </a>
 
-                <a href="javascript:void(0);" class="research-link expand-btn" onclick="toggleExtraInfo(this)">
-                  <ion-icon name="chevron-down-outline"></ion-icon>
-                  <span class="button-label">Technical Summary</span>
-                </a>
 
 
               </div>
 
 
-              <div class="extra-info">
-                <ul>
-
-                  <li>- Engineered <b class="highlight-keyword">hardware</b> prototypes to harvest, modulate, and
-                    transmit energy through the
-                    body to wirelessly charge wearables</li>
-                  <li>- Investigated equivalent capacitive coupling model for wireless power transfer </li>
-                  <li>- Built <b class="highlight-keyword">activity classification</b> applications using power signals
-                    from interaction
-                    events</li>
-                </ul>
-              </div>
 
             </div>
 
@@ -500,29 +301,11 @@
 
 
 
-                <a href="javascript:void(0);" class="research-link expand-btn" onclick="toggleExtraInfo(this)">
-                  <ion-icon name="chevron-down-outline"></ion-icon>
-                  <span class="button-label">Technical Summary</span>
-                </a>
 
 
 
               </div>
 
-              <div class="extra-info">
-                <ul>
-                  <li>- Conducted signal simulation and analysis to extract head gesture features in <b
-                      class="highlight-keyword">MATLAB</b></li>
-                  <li>- Characterized individual gesture features through OptiTrack <b class="highlight-keyword">motion
-                      capture</b></li>
-                  <li>- Developed a <b class="highlight-keyword">real-time</b> mmWave+IMU signal acquisition and
-                    processing pipeline in Python</li>
-                  <li>- Trained a spatiotemporal, multimodal <b class="highlight-keyword">deep learning model</b> to
-                    recognize head gestures</li>
-                  <li>- Built an application with <b class="highlight-keyword">Wear OS</b> for smartwatch-laptop data
-                    communication</li>
-                </ul>
-              </div>
             </div>
 
           </div>
@@ -561,27 +344,12 @@
                 </a>
 
 
-                <a href="javascript:void(0);" class="research-link expand-btn" onclick="toggleExtraInfo(this)">
-                  <ion-icon name="chevron-down-outline"></ion-icon>
-                  <span class="button-label">Technical Summary</span>
-                </a>
 
 
 
 
               </div>
 
-              <div class="extra-info">
-                <ul>
-                  <li>- Designed reflectors using optimization techniques to uniquely respond to
-                    interactions</li>
-
-                  <li>- Developed a <b class="highlight-keyword">real-time</b> signal processing pipeline in Python for
-                    object and activity
-                    recognition
-                  </li>
-                </ul>
-              </div>
 
             </div>
 
@@ -615,23 +383,11 @@
                   <ion-icon name="document-outline"></ion-icon> Paper
                 </a>
 
-                <a href="javascript:void(0);" class="research-link expand-btn" onclick="toggleExtraInfo(this)">
-                  <ion-icon name="chevron-down-outline"></ion-icon>
-                  <span class="button-label">Technical Summary</span>
-                </a>
 
 
 
               </div>
 
-              <div class="extra-info">
-                <ul>
-                  <li>- Designed a custom energy management <b class="highlight-keyword">circuit</b> that integrates
-                    energy harvesting, sensing, and
-                    actuation using the nRF52</li>
-                  <li>- Characterized power signal profiles from user interactions for activity sensing in Python</li>
-                </ul>
-              </div>
 
             </div>
 
@@ -668,26 +424,10 @@
                   <ion-icon name="play-circle-outline"></ion-icon> Video
                 </a>
 
-                <a href="javascript:void(0);" class="research-link expand-btn" onclick="toggleExtraInfo(this)">
-                  <ion-icon name="chevron-down-outline"></ion-icon>
-                  <span class="button-label">Technical Summary</span>
-                </a>
 
 
               </div>
 
-              <div class="extra-info">
-                <ul>
-                  <li>- Investigated <b class="highlight-keyword">radar signal</b> transmission and reflection
-                    properties</li>
-
-                  <li>- Designed reflector mechanisms with <b class="highlight-keyword">Fusion 360</b> for interactive
-                    sensing and <b class="highlight-keyword">real-time</b> signal
-                    processing
-                    pipelines in Python</li>
-                  </li>
-                </ul>
-              </div>
 
             </div>
 
@@ -743,21 +483,10 @@
                 </a>
 
 
-                <a href="javascript:void(0);" class="research-link expand-btn" onclick="toggleExtraInfo(this)">
-                  <ion-icon name="chevron-down-outline"></ion-icon>
-                  <span class="button-label">Technical Summary</span>
-                </a>
 
 
               </div>
 
-              <div class="extra-info">
-                <ul>
-
-                  <li>- Developed information encoding and decoding methods using cameras, light and reflectors</li>
-
-                </ul>
-              </div>
 
 
 
@@ -798,24 +527,12 @@
                 </a>
 
 
-                <a href="javascript:void(0);" class="research-link expand-btn" onclick="toggleExtraInfo(this)">
-                  <ion-icon name="chevron-down-outline"></ion-icon>
-                  <span class="button-label">Technical Summary</span>
-                </a>
 
 
               </div>
 
 
 
-              <div class="extra-info">
-                <ul>
-
-                  <li>- Implemented image processing algorithms for input sensing using Python (OpenCV)</li>
-                  <li>- Built prototypes with cameras, lasers and 3D-printed models</li>
-
-                </ul>
-              </div>
 
 
             </div>
@@ -866,27 +583,10 @@
                   <ion-icon name="play-circle-outline"></ion-icon> Video
                 </a>
 
-                <a href="javascript:void(0);" class="research-link expand-btn" onclick="toggleExtraInfo(this)">
-                  <ion-icon name="chevron-down-outline"></ion-icon>
-                  <span class="button-label">Technical Summary</span>
-                </a>
 
 
               </div>
 
-              <div class="extra-info">
-                <ul>
-                  <li>- Implemented signal denoising and synthesis through target and channel feature disentanglement
-                  </li>
-                  <li>- Implemented data collection and signal processing pipelines in <b
-                      class="highlight-keyword">C#</b></li>
-                  <li>- Designed and trained machine learning models for sensing applications using <b
-                      class="highlight-keyword">PyTorch</b></li>
-                  <li>- Deployed pre-trained models for <b class="highlight-keyword">real-time inference</b> using <b
-                      class="highlight-keyword">ONNX</b>
-                  </li>
-                </ul>
-              </div>
 
 
             </div>
@@ -912,23 +612,8 @@
 
               <!-- <p class="research-venue">Hands-on industrial project</p> -->
 
-              <div class="research-links">
-                <a href="javascript:void(0);" class="research-link expand-btn" onclick="toggleExtraInfo(this)">
-                  <ion-icon name="chevron-down-outline"></ion-icon>
-                  <span class="button-label">Technical Summary</span>
-                </a>
-              </div>
 
 
-              <div class="extra-info">
-                <ul>
-                  <li>- Implemented model predictive control and sliding mode control for trajectory tracking using
-                    <b class="highlight-keyword">Python, CARLA</b>
-                  </li>
-                  <li>- Integrated control algorithms into autonomous car codebase running on <b
-                      class="highlight-keyword">Linux</b></li>
-                </ul>
-              </div>
 
 
 
@@ -955,19 +640,8 @@
 
               <!-- <p class="research-venue">Hands-on industrial project</p> -->
 
-              <div class="research-links">
-                <a href="javascript:void(0);" class="research-link expand-btn" onclick="toggleExtraInfo(this)">
-                  <ion-icon name="chevron-down-outline"></ion-icon>
-                  <span class="button-label">Technical Summary</span>
-                </a>
-              </div>
 
 
-              <div class="extra-info">
-                <ul>
-                  <li>- Implemented speech recognition, object detection and localization in Python </li>
-                </ul>
-              </div>
 
 
 
@@ -980,11 +654,10 @@
 
         </section>
 
-      </article>
+        </section>
 
-      <!-- Life  -->
-
-      <article class="life" data-page="life">
+        <!-- LIFE -->
+        <section class="life page-section" id="life">
 
         <header>
           <h2 class="h2 article-title">My "HCI"</h2>
@@ -992,16 +665,9 @@
 
         <section class="about-text">
           <p>
-            I am an HCI researcher by day, aiming to creat technologies that shape a better future.
+            I am an HCI researcher by day, aiming to create technologies that shape a better future.
             By night, I switch to a different kind of HCI — Human-Cat Interaction,
             where my furry supervisors set the agenda.
-          </p>
-          <p>
-            They are key contributors to both the breakthroughs and the breakdowns of my research,
-            snoring their opinions into my zoom meetings,
-            shutting down my computer with a single paw while I am on Overleaf,
-            waking me up at 5am to make sure I never miss the AOE deadline,
-            and chewing through my breadboard jumper wires for quality control. True collaborators.
           </p>
         </section>
 
@@ -1030,6 +696,8 @@
 
         </ul>
 
+        </section>
+
       </article>
 
     </div>
@@ -1052,45 +720,8 @@
   <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
   <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
 
-  <script>
-    function toggleExtraInfo(button) {
-      const infoBox = button.closest('.research-links').nextElementSibling;
-      const isOpen = infoBox.classList.contains("open");
-
-      if (isOpen) {
-        infoBox.classList.remove("open");
-        button.querySelector('.button-label').textContent = "Technical Summary";
-      } else {
-        infoBox.classList.add("open");
-        button.querySelector('.button-label').textContent = "Hide Summary";
-      }
-    }
-  </script>
 
 
-  <script>
-    const toggleAllBtn = document.getElementById('toggle-all-btn');
-    let allExpanded = false;
-
-    toggleAllBtn.addEventListener('click', () => {
-      const allInfoBoxes = document.querySelectorAll('.extra-info');
-      const allButtons = document.querySelectorAll('.research-links .button-label');
-
-      allExpanded = !allExpanded;
-
-      allInfoBoxes.forEach(infoBox => {
-        infoBox.classList.toggle('open', allExpanded);
-      });
-
-      allButtons.forEach(label => {
-        label.textContent = allExpanded ? "Hide Summary" : "Technical Summary";
-      });
-
-      toggleAllBtn.textContent = allExpanded
-        ? "Click here to collapse technical summaries for all research projects"
-        : "Click here to expand technical summaries for all research projects";
-    });
-  </script>
 
 </body>
 
